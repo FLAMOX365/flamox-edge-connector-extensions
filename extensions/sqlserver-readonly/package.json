@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk",
-    "tedious": "20.4.0"
+    "tedious": "20.4.3"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "tsx": "^4.23.15",
     "typescript": "7.0.2"
   }
