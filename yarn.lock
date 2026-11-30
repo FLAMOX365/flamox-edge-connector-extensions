@@ -117,7 +117,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@azure/identity@npm:^4.13.1":
+"@azure/identity@npm:^4.14.1":
   version: 4.14.1
   resolution: "@azure/identity@npm:4.14.1"
   dependencies:
@@ -215,20 +215,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:^2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/biome@npm:2.6.8"
+"@biomejs/biome@npm:^2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/biome@npm:2.6.9"
   dependencies:
-    "@biomejs/cli-android-arm64": "npm:2.6.8"
-    "@biomejs/cli-android-x64": "npm:2.6.8"
-    "@biomejs/cli-darwin-arm64": "npm:2.6.8"
-    "@biomejs/cli-darwin-x64": "npm:2.6.8"
-    "@biomejs/cli-linux-arm64": "npm:2.6.8"
-    "@biomejs/cli-linux-arm64-musl": "npm:2.6.8"
-    "@biomejs/cli-linux-x64": "npm:2.6.8"
-    "@biomejs/cli-linux-x64-musl": "npm:2.6.8"
-    "@biomejs/cli-win32-arm64": "npm:2.6.8"
-    "@biomejs/cli-win32-x64": "npm:2.6.8"
+    "@biomejs/cli-android-arm64": "npm:2.6.9"
+    "@biomejs/cli-android-x64": "npm:2.6.9"
+    "@biomejs/cli-darwin-arm64": "npm:2.6.9"
+    "@biomejs/cli-darwin-x64": "npm:2.6.9"
+    "@biomejs/cli-linux-arm64": "npm:2.6.9"
+    "@biomejs/cli-linux-arm64-musl": "npm:2.6.9"
+    "@biomejs/cli-linux-x64": "npm:2.6.9"
+    "@biomejs/cli-linux-x64-musl": "npm:2.6.9"
+    "@biomejs/cli-win32-arm64": "npm:2.6.9"
+    "@biomejs/cli-win32-x64": "npm:2.6.9"
   dependenciesMeta:
     "@biomejs/cli-android-arm64":
       optional: true
@@ -252,76 +252,76 @@ __metadata:
       optional: true
   bin:
     biome: bin/biome
-  checksum: 10c0/0a8e2a3ec88ca75221aaeef2bd0bd9ab5e50b405e1365c41078e52af6f97f17f57934998c3cc87d3212726155c3766b10eb65c992c539a465fce6efda2fc06d0
+  checksum: 10c0/99e748a06a55f574ab321c0e693bd89b72452b9b5762fbb600fc7a1e4fd1286da5667399f0fb09da81e5fc338e3b50a7b831579376e9980ba8bbac1a0985c4b4
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-android-arm64@npm:2.6.8"
+"@biomejs/cli-android-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-android-arm64@npm:2.6.9"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-android-x64@npm:2.6.8"
+"@biomejs/cli-android-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-android-x64@npm:2.6.9"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.8"
+"@biomejs/cli-darwin-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.9"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-darwin-x64@npm:2.6.8"
+"@biomejs/cli-darwin-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-darwin-x64@npm:2.6.9"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64-musl@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.8"
+"@biomejs/cli-linux-arm64-musl@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.9"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-arm64@npm:2.6.8"
+"@biomejs/cli-linux-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-arm64@npm:2.6.9"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64-musl@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.8"
+"@biomejs/cli-linux-x64-musl@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.9"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-linux-x64@npm:2.6.8"
+"@biomejs/cli-linux-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-linux-x64@npm:2.6.9"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-arm64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-win32-arm64@npm:2.6.8"
+"@biomejs/cli-win32-arm64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-win32-arm64@npm:2.6.9"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-x64@npm:2.6.8":
-  version: 2.6.8
-  resolution: "@biomejs/cli-win32-x64@npm:2.6.8"
+"@biomejs/cli-win32-x64@npm:2.6.9":
+  version: 2.6.9
+  resolution: "@biomejs/cli-win32-x64@npm:2.6.9"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -410,8 +410,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@edge-extensions/catalog@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:^2.6.8"
-    "@types/node": "npm:26.6.6"
+    "@biomejs/biome": "npm:^2.6.9"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -422,7 +422,7 @@ __metadata:
   resolution: "@edge-extensions/customer-display@workspace:extensions/customer-display"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -433,7 +433,7 @@ __metadata:
   resolution: "@edge-extensions/customer-owned-backup@workspace:extensions/customer-owned-backup"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -444,7 +444,7 @@ __metadata:
   resolution: "@edge-extensions/data-hotfolder@workspace:extensions/data-hotfolder"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -455,7 +455,7 @@ __metadata:
   resolution: "@edge-extensions/dms-nas-archive@workspace:extensions/dms-nas-archive"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -466,7 +466,7 @@ __metadata:
   resolution: "@edge-extensions/erp-rest-odata@workspace:extensions/erp-rest-odata"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -477,7 +477,7 @@ __metadata:
   resolution: "@edge-extensions/hello-world@workspace:extensions/hello-world"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -488,7 +488,7 @@ __metadata:
   resolution: "@edge-extensions/internal-webhook-relay@workspace:extensions/internal-webhook-relay"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -499,7 +499,7 @@ __metadata:
   resolution: "@edge-extensions/network-printer@workspace:extensions/network-printer"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -510,8 +510,8 @@ __metadata:
   resolution: "@edge-extensions/sqlserver-readonly@workspace:extensions/sqlserver-readonly"
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
-    "@types/node": "npm:26.6.6"
-    tedious: "npm:20.4.0"
+    "@types/node": "npm:26.6.11"
+    tedious: "npm:20.4.3"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
   languageName: unknown
@@ -523,7 +523,7 @@ __metadata:
   dependencies:
     "@edge-connector/sdk": "portal:../../dependencies/edge-connector/sdk"
     "@noble/hashes": "npm:2.4.0"
-    "@types/node": "npm:26.6.6"
+    "@types/node": "npm:26.6.11"
     saxes: "npm:^6.0.0"
     tsx: "npm:^4.23.15"
     typescript: "npm:7.0.2"
@@ -721,13 +721,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@js-joda/core@npm:^6.0.1":
-  version: 6.3.0
-  resolution: "@js-joda/core@npm:6.3.0"
-  checksum: 10c0/b831d7042ed2ac0da35390325a9c2266898d67d8e0db9fef8f87865c6afc3cd54ff108b65ce03d778f4940e4e071e201b870b005a0c032e39b8055e55e3ab351
-  languageName: node
-  linkType: hard
-
 "@noble/hashes@npm:2.4.0":
   version: 2.4.0
   resolution: "@noble/hashes@npm:2.4.0"
@@ -744,12 +737,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:26.6.6":
-  version: 26.6.6
-  resolution: "@types/node@npm:26.6.6"
+"@types/node@npm:26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/5cb63f644f6e85a257a9cd2403cbcbe196760e2a35fd3ec9fb8b5cff663e14cc832b198cc17b53f870a2e30900ed45a1fb3f53e6589aba26b8e8c484aa672053
+  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
   languageName: node
   linkType: hard
 
@@ -1570,20 +1563,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tedious@npm:20.4.0":
-  version: 20.4.0
-  resolution: "tedious@npm:20.4.0"
+"tedious@npm:20.4.3":
+  version: 20.4.3
+  resolution: "tedious@npm:20.4.3"
   dependencies:
     "@azure/core-auth": "npm:^1.10.1"
-    "@azure/identity": "npm:^4.13.1"
+    "@azure/identity": "npm:^4.14.1"
     "@azure/keyvault-keys": "npm:^4.10.2"
-    "@js-joda/core": "npm:^6.0.1"
     "@types/node": "npm:>=22"
     bl: "npm:^6.1.4"
     iconv-lite: "npm:^0.7.0"
     js-md4: "npm:^0.3.2"
     native-duplexpair: "npm:^1.0.0"
-  checksum: 10c0/df837764c2831ddbc06b69d2f825ff864161636b123ec7414cfebc58ec3abcfcce03b2df57932839bbf7b9810a991343e92c3f7c2f6ef56b55e98953b5165233
+  checksum: 10c0/494c524e5027b80d73cb28c59b5406a6716d164cef3deac36b533f0d7e3d3af547166ad1800ef239484302de6ee106ee38fc877a874b8be6fcb56af125d96c66
   languageName: node
   linkType: hard
 
